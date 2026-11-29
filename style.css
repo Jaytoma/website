@@ -137,7 +137,7 @@ footer {
     display: flex;
     justify-content: right;
     margin-top: auto;
-    h1 {
+    h1, h3 {
       color: #ab9ff6;
     }
 }
