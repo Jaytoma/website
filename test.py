@@ -15,6 +15,9 @@ def greetkey(event):
 
 def checkdigit(event):
     code = document.getElementById('barcode').value
+    if len(code) != 12:
+        display('Not the correct length', target='checkout', append=False)
+        return
     sum1 = 0
     sum2 = 0
     for i in range(12):
